@@ -1,0 +1,17 @@
+<Window x:Class="BookShop.TovariWindow" 
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" 
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+        Title="Товары" Width="1000" Height="700" WindowStartupLocation="CenterScreen" FontFamily="Comic Sans MS">
+    <Grid>
+        <TextBlock Text="Список товаров" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,10,0,0" Width="180" Height="28"/>
+        <TextBlock x:Name="Fio"  HorizontalAlignment="Left" VerticalAlignment="Top" Margin="650,10,0,0" Width="310" Height="28"/>
+        <TextBox x:Name="Poisk" TextChanged="Izmenenie" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,50,0,0" Width="250" Height="28"/>
+        <ComboBox x:Name="Sort" SelectionChanged="Izmenenie" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="280,50,0,0" Width="220" Height="28"/>
+        <ComboBox x:Name="Filter" SelectionChanged="Izmenenie" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="510,50,0,0" Width="220" Height="28"/>
+        <ListBox x:Name="TovarList" MouseDoubleClick="Redakt" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,95,0,0" Width="940" Height="500"/>
+        <Button x:Name="DobavButton" Content="Добавить товар" Click="Dobav" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,610,0,0" Width="130" Height="32"/>
+        <Button x:Name="UdalButton" Content="Удалить" Click="Udal" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="160,610,0,0" Width="130" Height="32"/>
+        <Button x:Name="ZakazButton" Content="Заказы" Click="Zakaz" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="300,610,0,0" Width="130" Height="32"/>
+        <Button Content="Выход" Click="Vihod" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="830,610,0,0" Width="130" Height="32"/>
+    </Grid>
+</Window>
