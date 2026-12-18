@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.ЕдиницыИзмерения" id="3f002f6b-d2ec-4e3e-ac99-f96fdd7f6b69" configVersion="edec248cf3fd4f4c82fe6fec7fee394f00000000"/>
+		<Metadata name="Catalog.Категории" id="2c7c63f6-bec6-47d7-9938-75165631d7d4" configVersion="9d494b63b4c5f746a109a6d1ba2e423800000000"/>
+		<Metadata name="Catalog.Пользователи" id="6491fe27-f605-44b2-b9d7-7e3996860bb7" configVersion="fe6935f1636e4347b86777369b1eb32a00000000">
+			<Metadata name="Catalog.Пользователи.Attribute.Роль" id="048d3ab9-cc3a-4999-bb7e-5c974848c49b"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Пароль" id="14060431-d50b-423a-a596-b4fa1631a67a"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Логин" id="c5be4bca-7eca-4027-b2dd-83da9e7e4367"/>
+		</Metadata>
+		<Metadata name="Catalog.Пользователи.Form.ФормаСписка" id="2cfbb56e-77cc-486d-afbd-f0fd4ee69bb7" configVersion="6976d69ca9ee7942b731c9144dc345eb00000000"/>
+		<Metadata name="Catalog.Пользователи.Form.ФормаСписка.Form" id="2cfbb56e-77cc-486d-afbd-f0fd4ee69bb7.0" configVersion="696c7f6ea3348c46be1988bc37d7b0cd00000000"/>
+		<Metadata name="Catalog.Поставщики" id="85c4e583-b1ad-45f2-9173-6a1742fcf69e" configVersion="72b10647aab41e48a8642df931d3d95a00000000"/>
+		<Metadata name="Catalog.Производители" id="e377b18d-c4a3-469b-8e6a-551fb4bc3559" configVersion="e309478dbbb22a41a7958195dac728d200000000"/>
+		<Metadata name="Catalog.ПунктыВыдачи" id="1844c695-dc6c-445e-b7ba-0b23cb0bb05e" configVersion="3387998b539f444fbe014302e745411000000000"/>
+		<Metadata name="Catalog.ПунктыВыдачи.Form.ФормаСписка" id="456ae4a6-f016-4c57-bb97-58f54b01e9fa" configVersion="bb0ab4a27699a9468a4188b565dc83ec00000000"/>
+		<Metadata name="Catalog.ПунктыВыдачи.Form.ФормаСписка.Form" id="456ae4a6-f016-4c57-bb97-58f54b01e9fa.0" configVersion="d7087eac2f0fa644bde4679b36386afb00000000"/>
+		<Metadata name="Catalog.Товары" id="4abe437d-d291-4fcc-985b-0ac446d76726" configVersion="b2dd693971062c44bf3fd49631ac37cf00000000">
+			<Metadata name="Catalog.Товары.Attribute.Артикул" id="0c62292c-67b2-46b5-9c8b-e91206cd2fd0"/>
+			<Metadata name="Catalog.Товары.Attribute.Фото" id="32abc79c-b216-453c-af88-a1c3574ba437"/>
+			<Metadata name="Catalog.Товары.Attribute.Остаток" id="3f62f1f6-2d38-4c27-9099-61f99221d924"/>
+			<Metadata name="Catalog.Товары.Attribute.Категория" id="66c062bb-90ae-4c2c-a5a0-e578ee4fc5ab"/>
+			<Metadata name="Catalog.Товары.Attribute.Скидка" id="67d9f404-4e74-42b4-a3ff-3e553d4c4571"/>
+			<Metadata name="Catalog.Товары.Attribute.Единица" id="8381e346-4109-411c-9f3e-b11176c93808"/>
+			<Metadata name="Catalog.Товары.Attribute.Производитель" id="8d1f23b3-97a6-4b57-aaf1-612b8d5114e9"/>
+			<Metadata name="Catalog.Товары.Attribute.Поставщик" id="a8b36df0-bf5b-4fde-a97a-65b4210e15dd"/>
+			<Metadata name="Catalog.Товары.Attribute.Цена" id="b1d38e45-191a-436e-a9ad-1205dc4618d6"/>
+			<Metadata name="Catalog.Товары.Attribute.Описание" id="b79f0e4e-3f5a-44e1-9e68-1ff6707e3130"/>
+		</Metadata>
+		<Metadata name="Catalog.Товары.Form.ФормаСписка" id="846c43ce-580f-471d-b79f-8bfb93c66081" configVersion="7ea93bb0ad5bf74fa3697d719ea82a6000000000"/>
+		<Metadata name="Catalog.Товары.Form.ФормаСписка.Form" id="846c43ce-580f-471d-b79f-8bfb93c66081.0" configVersion="e9f45b0cf4ce664fae308732a2d5998200000000"/>
+		<Metadata name="Catalog.Товары.Form.ФормаЭлемента" id="f5f34848-b328-4575-9c1b-6df48a3b190b" configVersion="80f13312d4bad64d9dcbd49a4ed433c900000000"/>
+		<Metadata name="Catalog.Товары.Form.ФормаЭлемента.Form" id="f5f34848-b328-4575-9c1b-6df48a3b190b.0" configVersion="d4f9b890dbf21641be361d7c2e332c3f00000000"/>
+		<Metadata name="Catalog.Товары.ObjectModule" id="4abe437d-d291-4fcc-985b-0ac446d76726.0" configVersion="909145265ae1854887c96be0f766fc6400000000"/>
+		<Metadata name="CommonPicture.Заглушка" id="617bf73c-bcf1-4af7-a4a5-fa3087131fcf" configVersion="1237990d48e28b42857cd8e9338b617500000000"/>
+		<Metadata name="CommonPicture.Заглушка.Picture" id="617bf73c-bcf1-4af7-a4a5-fa3087131fcf.0" configVersion="7a6907f8d033d3408a6aaf9559aac81200000000"/>
+		<Metadata name="Configuration.ЧитайГород" id="80048d53-8520-49a4-828e-edbaad214cbb" configVersion="a131f48a94914e4790dbe0d9a389c9cd00000000"/>
+		<Metadata name="Configuration.ЧитайГород.HomePageWorkArea" id="7b3b6311-3871-421b-818e-6664c2c535de.8" configVersion="e18a82aca8e9dd45bbaf81b524d1446200000000"/>
+		<Metadata name="Document.Заказ" id="14daf237-ba88-490a-bb10-31dc4cec0c2e" configVersion="1d2ea9620823384491c1b7256e75ba2e00000000">
+			<Metadata name="Document.Заказ.Attribute.Клиент" id="01d647d2-1099-489c-95f4-4697c624142a"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Товар" id="2b99e905-fd64-416c-9ca3-9544b0a5d1c2"/>
+			<Metadata name="Document.Заказ.Attribute.ПунктВыдачи" id="33b5ec58-3d6a-42dd-a0c1-85ab0c1eeaca"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары" id="80fba7b1-0264-48c9-8403-8bddb6a5c8fd"/>
+			<Metadata name="Document.Заказ.Attribute.Статус" id="bbbdb04d-c012-4a20-bf62-816af1f3a5ec"/>
+			<Metadata name="Document.Заказ.Attribute.КодПолучения" id="cd269c06-c7db-4a28-b9e9-04364d5c7b08"/>
+			<Metadata name="Document.Заказ.Attribute.ДатаДоставки" id="d6d36a08-a72e-41df-9efc-2c881a71ce7f"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Количество" id="e667114f-d9e1-47a1-aaa1-1002f38417b2"/>
+		</Metadata>
+		<Metadata name="Document.Заказ.Form.ФормаСписка" id="9c5ab178-b679-42b1-b388-4899b8b2fafb" configVersion="6137c2167a9d194c8d4f567c54496b5600000000"/>
+		<Metadata name="Document.Заказ.Form.ФормаСписка.Form" id="9c5ab178-b679-42b1-b388-4899b8b2fafb.0" configVersion="f106324a3c12a1448a33e122d75101da00000000"/>
+		<Metadata name="Enum.РолиПользователей" id="55618575-fd91-4d99-a77e-cfa0e6dec24d" configVersion="15a380cb5d87504e9bc8a74deed652d700000000">
+			<Metadata name="Enum.РолиПользователей.EnumValue.Клиент" id="440e63c4-3259-4f20-8d18-7be057755fc0"/>
+			<Metadata name="Enum.РолиПользователей.EnumValue.Администратор" id="54047a83-aaf7-4053-8566-07ddf5b3b6eb"/>
+			<Metadata name="Enum.РолиПользователей.EnumValue.Менеджер" id="d22f18d1-3a93-4c75-92a4-bd9efe24fe00"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусыЗаказов" id="04598adc-923f-42bc-9249-23d23e263834" configVersion="76cc016638f44a4293436fc198b5c5ab00000000">
+			<Metadata name="Enum.СтатусыЗаказов.EnumValue.Новый" id="adaf4072-4ac1-4551-b7ef-33f816031230"/>
+			<Metadata name="Enum.СтатусыЗаказов.EnumValue.Завершен" id="e17415a8-b64e-4770-8e22-afaef8c709fe"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="0a2e8a92-a8d2-4975-9eac-c5bf56f1679c" configVersion="2396495ed94348408033859bdb8d15a400000000"/>
+		<Metadata name="Role.Администратор" id="9ac819a8-3e48-47eb-87a0-e0584465fa1a" configVersion="334a4c09615af54b98fa3da21310d0e100000000"/>
+		<Metadata name="Role.Администратор.Rights" id="9ac819a8-3e48-47eb-87a0-e0584465fa1a.0" configVersion="e1c45a970ee5f645af0bdbe7cc994a6200000000"/>
+		<Metadata name="Role.Гость" id="6ab7e443-02e3-4829-b524-5462ad88301e" configVersion="0474de6c5aad734cbaaeec537879b3c500000000"/>
+		<Metadata name="Role.Гость.Rights" id="6ab7e443-02e3-4829-b524-5462ad88301e.0" configVersion="21dd38247b0214418a6d5ee2ba6f2dda00000000"/>
+		<Metadata name="Role.Клиент" id="aace7bf9-3187-4b5f-ba88-cc9a04ba0102" configVersion="aa021346ec252b44866982a90ae1cb3e00000000"/>
+		<Metadata name="Role.Клиент.Rights" id="aace7bf9-3187-4b5f-ba88-cc9a04ba0102.0" configVersion="f73909ec472bca45b92d0549aac86dc600000000"/>
+		<Metadata name="Role.Менеджер" id="0054455e-a136-42dc-89ea-bb3adec6d25f" configVersion="15bddac294eceb438e67e8d65c1b924000000000"/>
+		<Metadata name="Role.Менеджер.Rights" id="0054455e-a136-42dc-89ea-bb3adec6d25f.0" configVersion="abcfe6bde638ea428a0cc728e111079100000000"/>
+		<Metadata name="Style.Стиль1" id="19ba8184-754a-49ae-8388-492b9e2c2e70" configVersion="45cd7b7b6008e5459be20eabe188a21700000000"/>
+		<Metadata name="Style.Стиль1.Style" id="19ba8184-754a-49ae-8388-492b9e2c2e70.0" configVersion="db9bad264c29b841867e7a377a439b4100000000"/>
+		<Metadata name="StyleItem.ОсновнойШрифт" id="ec16ea57-18ec-400f-960c-80f10f370ec9" configVersion="0ad1dc54161c884f862790fc195318fb00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
